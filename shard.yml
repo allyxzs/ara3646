@@ -1,0 +1,10 @@
+name: ara3646
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Islands & Archipelagos Scale & Distance Calculator — converts map measurements for island hops: real distance and area from the scale you type in (ARA 3646, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3646:
+    main: src/main.cr
