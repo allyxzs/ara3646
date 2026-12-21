@@ -1,0 +1,33 @@
+{
+ "n": 3646,
+ "name": "Islands & Archipelagos Scale & Distance Calculator",
+ "function": "converts map measurements for island hops: real distance and area from the scale you type in",
+ "palette": "#2dd4bf",
+ "layout": "bench",
+ "port": 36460,
+ "defaults": [
+  8.0,
+  100000.0,
+  40.0,
+  1.0
+ ],
+ "result": [
+  8.0,
+  1000.0,
+  40.0,
+  40.0
+ ],
+ "inputs": [
+  "Map distance (cm)",
+  "Scale denominator (1:x, enter x)",
+  "Map area (cm2)",
+  "Sheets"
+ ],
+ "outputs": [
+  "Real distance (km)",
+  "Meters per map cm",
+  "Real area (km2)",
+  "Total area, all sheets (km2)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M18 88 #2dd4bf36 62 84 62 102 88 #2dd4bf84 100 36 100 18 88Z\" fill=\"#2dd4bf\"/><path d=\"M60 70 #2dd4bf58 48 44 38 28 40 M60 70 #2dd4bf64 46 80 36 94 40\" fill=\"none\" stroke=\"#2dd4bf\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}
